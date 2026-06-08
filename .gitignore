@@ -1,0 +1,23 @@
+# Rust
+/target
+Cargo.lock
+
+# JetBrains
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# WASM build artifacts
+pkg/
+*.wasm
+*.js
+node_modules/
+
+# Local env
+.env
+.env.*
